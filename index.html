@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#140b34">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; object-src 'none'">
+<title>Pixel Contacts</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <aside id="rail">
+    <div class="brand"><img src="icon.svg" alt="" width="40" height="40"><h1>Pixel Contacts</h1></div>
+    <div class="orb" id="orb" aria-hidden="true"></div>
+    <nav aria-label="Places">
+      <button id="go-drift">Drift</button>
+      <button id="go-list">A to Z</button>
+      <button id="go-dial">Dial pad</button>
+      <button id="go-card">My QR</button>
+      <button id="go-help" class="help-nav">Help</button>
+    </nav>
+  </aside>
+  <main>
+    <header>
+      <input id="search" type="search" placeholder="Search name or number" aria-label="Search contacts">
+      <button id="add" class="primary">New contact</button>
+      <button id="more">Import and backup</button>
+    </header>
+    <section id="stage" aria-live="polite"></section>
+  </main>
+</div>
+<section id="help" hidden aria-label="Help calls"></section>
+<input id="file" type="file" accept=".vcf,text/vcard,text/x-vcard" hidden>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status" hidden></div>
+<script src="qr.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

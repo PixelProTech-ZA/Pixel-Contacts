@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="116" fill="#140b34"/>
+  <!-- two people as interlocking buoys, with the signal between them -->
+  <path d="M96 330C152 296 200 296 256 330S360 364 416 330V382C360 418 312 418 256 382S152 346 96 382Z" fill="#7b2fff"/>
+  <path d="M148 418C184 402 220 402 256 420S328 438 364 420V444C328 462 292 462 256 444S184 426 148 442Z" fill="#33209a"/>
+  <path d="M178 106A82 82 0 1 1 178 270L156 306L146 262A82 82 0 0 1 178 106Z" fill="#00d4aa"/>
+  <path d="M334 142A68 68 0 1 0 334 278L354 306L362 270A68 68 0 0 0 334 142Z" fill="#d8b96a"/>
+  <circle cx="178" cy="188" r="30" fill="#140b34"/>
+  <rect x="316" y="192" width="36" height="36" rx="6" transform="rotate(45 334 210)" fill="#140b34"/>
+</svg>
